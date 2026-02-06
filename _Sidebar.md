@@ -12,7 +12,7 @@
 - [Database](Database)
 
 ### 3. Modeling
-- [Modeling & Metrics](Modeling-&-Metrics)
+- [Analytical Framework & Metrics](Analytical Framework & Metrics)
 
 ### 4. Collaboration
 - [Branching & Release Guide](Branching-&-Release-Guide)
