@@ -2,7 +2,7 @@
 
 이 위키는 본 프로젝트의 설계/DB/모델링/운영(브랜치) 문서를 정리합니다.
 
-## 📌 빠른 이동
+## 빠른 이동
 1. [Project Overview](../../wiki/Project-Overview)
 2. [Architecture & Pipeline](../../wiki/Architecture-&-Pipeline)
 3. [Database](../../wiki/Database)
@@ -11,7 +11,7 @@
 
 ---
 
-## 🧭 문서 구조
+## 문서 구조
 - **Project Overview**: 문제 정의, 목표, 핵심 기능
 - **Architecture & Pipeline**: 크롤링→DB→분석→서비스 흐름
 - **Database**: ERD, 테이블/컬럼, 조인 관계
