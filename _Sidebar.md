@@ -1,4 +1,4 @@
-## Used Car Decision Support Wiki
+🚗 Used Car Decision Support Wiki
 
 - [Home](Home)
 
@@ -11,8 +11,8 @@
 - [Architecture & Pipeline](Architecture-&-Pipeline)
 - [Database](Database)
 
-### 3. Modeling
-- [Analytical Framework & Metrics](Analytical Framework & Metrics)
+### 3. Analytical Framework
+- [Analytical Framework & Metrics](Analytical-Framework-&-Metrics)
 
 ### 4. Collaboration
 - [Branching & Release Guide](Branching-&-Release-Guide)
