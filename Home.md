@@ -1,7 +1,6 @@
-Welcome to the team_flex_used_car wiki!
-# 팀 FLEX 중고차 구매 의사결정 지원 서비스 (Wiki)
+# SKN26-1ST-1TEAM  중고차 구매 의사결정 지원 서비스 (Wiki)
 
-이 위키는 프로젝트의 설계/DB/모델링/운영(브랜치) 문서를 정리합니다.
+이 위키는 본 프로젝트의 설계/DB/모델링/운영(브랜치) 문서를 정리합니다.
 
 ## 📌 빠른 이동
 1. [Project Overview](../../wiki/Project-Overview)
