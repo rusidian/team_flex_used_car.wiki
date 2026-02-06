@@ -210,6 +210,9 @@ erDiagram
 
 ## 6. 물리 모델 설계 특징
 
+<img width="1789" height="910" alt="image" src="https://github.com/user-attachments/assets/c48b5b7d-1988-4fe8-ad0c-6d8e1c36483a" />
+
+
 ### 6.1 정규화 적용
 - 제원 / 매물 분리
 - 브랜드 분리
