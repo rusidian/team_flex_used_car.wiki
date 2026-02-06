@@ -1,5 +1,3 @@
-# Analytical Framework & Metrics
-
 본 프로젝트는 데이터 기반 학습 모델을 구축하기보다,  
 선행 연구에서 검증된 감가 계수와 시장 관행을 반영한  
 **룰 기반 분석 프레임워크(rule-based analytical framework)** 를 설계하였다.
