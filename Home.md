@@ -3,11 +3,18 @@
 이 위키는 본 프로젝트의 설계/DB/분석 프레임워크/운영(브랜치) 문서를 정리합니다.
 
 ## 빠른 이동
-1. [Project Overview](../../wiki/Project-Overview)
-2. [Architecture & Pipeline](../../wiki/Architecture-&-Pipeline)
-3. [Database](../../wiki/Database)
-4. [Analytical Framework & Metrics](../../wiki/Analytical-Framework-&-Metrics)
-5. [Branching & Release Guide](../../wiki/Branching-&-Release-Guide)
+### 1. Project
+- [Project Overview](Project-Overview)
+
+### 2. System
+- [Architecture & Pipeline](Architecture-&-Pipeline)
+- [Database](Database)
+
+### 3. Analytical Framework
+- [Analytical Framework & Metrics](Analytical-Framework-&-Metrics)
+
+### 4. Collaboration
+- [Branching & Release Guide](Branching-&-Release-Guide)
 
 ---
 
