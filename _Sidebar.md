@@ -1,4 +1,4 @@
-## 🚗 Used Car Decision Support Wiki
+## Used Car Decision Support Wiki
 
 - [Home](Home)
 
