@@ -1,6 +1,6 @@
 ---
 
-### 📚 Wiki Navigation
+### Wiki Navigation
 - [Home](../../wiki/Home)
 - [Project Overview](../../wiki/Project-Overview)
 - [Architecture & Pipeline](../../wiki/Architecture-&-Pipeline)
@@ -10,4 +10,4 @@
 
 ---
 
-🚗 Team FLEX · Used Car Decision Support Service
+Team FLEX · Used Car Decision Support Service
